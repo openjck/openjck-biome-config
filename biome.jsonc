@@ -1,4 +1,13 @@
 {
+  // The "$schema" key, which is normally the first line in a Biome
+  // configuration file, is **not** required, and omitting it in shared configs
+  // is recommended.
+  //
+  //   https://github.com/biomejs/biome/discussions/5729#discussioncomment-12899686
+  //
+  // I have also found that when it is _not_ omitted, consuming projects get
+  // error messages or warnings from Biome complaining that the schema of the
+  // consuming project's config and the schema of this shared config conflict.
   "files": {
     "includes": ["**", "!vendor"],
   },
