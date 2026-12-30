@@ -11,8 +11,8 @@
     "access": "public"
   },
   "scripts": {
-    "check": "biome check",
-    "check:fix": "biome check --write"
+    "lint": "biome check",
+    "lint:fix": "biome check --write"
   },
   "peerDependencies": {
     "@biomejs/biome": "2.x"
