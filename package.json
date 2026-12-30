@@ -1,7 +1,7 @@
 {
   "name": "@openjck/biome-config",
   "version": "2.2.1",
-  "description": "John Karahalis' personal Biome configuration",
+  "description": "The Biome configuration used by John Karahalis in his personal projects",
   "type": "module",
   "exports": {
     "biome": "./biome.jsonc"
